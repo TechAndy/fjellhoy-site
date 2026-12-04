@@ -364,4 +364,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://fjellhoy.com/en/bot-maler.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fjellhoy.com/bot-maler.html"/>
   </url>
+  <url>
+    <loc>https://fjellhoy.com/forste-aiaften-i-tonsberg.html</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://fjellhoy.com/forste-aiaften-i-tonsberg.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://fjellhoy.com/forste-aiaften-i-tonsberg.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fjellhoy.com/forste-aiaften-i-tonsberg.html"/>
+  </url>
 </urlset>

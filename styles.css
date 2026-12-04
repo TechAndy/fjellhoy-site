@@ -708,3 +708,19 @@ svg{flex-shrink:0}
 .skip-link{position:absolute;left:12px;top:-40px;z-index:10000;padding:8px 14px;background:#fff;color:var(--ink);font-weight:600;border-radius:8px;text-decoration:none;box-shadow:var(--shadow)}
 .skip-link:focus,.skip-link:focus-visible{top:12px;outline:3px solid var(--accent);outline-offset:3px}
 .section-subhead{font-family:var(--serif);font-size:1.35rem;margin:0 0 18px;color:var(--ink)}
+/* Aktuelt article: first AI:Aften */
+
+.legal.aktuelt{margin-inline:auto}
+.aktuelt-hero,
+.aktuelt-figure,
+.aktuelt-pair{margin:24px 0 28px}
+.aktuelt-hero-frame{aspect-ratio:3/2;overflow:hidden;border-radius:14px;border:1px solid var(--line);background:var(--sand-200)}
+.aktuelt-hero-frame img{width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block}
+.aktuelt-figure{margin-left:0;margin-right:0}
+.aktuelt-figure img,
+.aktuelt-pair img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}
+.aktuelt-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.aktuelt-pair figure{margin:0}
+.aktuelt-hero figcaption,
+.aktuelt-figure figcaption,
+.aktuelt-pair figcaption{margin:8px 2px 0;color:var(--ink-3);font-size:14px;font-weight:400;line-height:1.4}

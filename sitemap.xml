@@ -370,4 +370,10 @@
     <xhtml:link rel="alternate" hreflang="no" href="https://fjellhoy.com/forste-aiaften-i-tonsberg.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fjellhoy.com/forste-aiaften-i-tonsberg.html"/>
   </url>
+  <url>
+    <loc>https://fjellhoy.com/blogg.html</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://fjellhoy.com/blogg.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://fjellhoy.com/blogg.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fjellhoy.com/blogg.html"/>
+  </url>
 </urlset>

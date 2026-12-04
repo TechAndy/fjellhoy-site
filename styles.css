@@ -710,35 +710,45 @@ svg{flex-shrink:0}
 .section-subhead{font-family:var(--serif);font-size:1.35rem;margin:0 0 18px;color:var(--ink)}
 /* Aktuelt article: first AI:Aften */
 
-.legal.aktuelt{margin-inline:auto}
+.legal.aktuelt{margin-inline:auto;overflow-wrap:break-word}
 .aktuelt-hero,
 .aktuelt-figure,
-.aktuelt-pair{margin:24px 0 28px}
-.aktuelt-hero-frame{aspect-ratio:3/2;overflow:hidden;border-radius:14px;border:1px solid var(--line);background:var(--sand-200)}
-.aktuelt-hero-frame img{width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block}
+.aktuelt-pair{margin:24px 0 28px;max-width:100%;min-width:0}
+.aktuelt-hero-frame{overflow:hidden;max-width:100%;border-radius:14px;border:1px solid var(--line);background:var(--sand-200)}
+.aktuelt-hero-frame img,
+.aktuelt-figure img,
+.aktuelt-pair img{width:100%;max-width:100%;height:auto;object-fit:cover;display:block}
+.aktuelt-hero-frame img{aspect-ratio:3/2;object-position:center 42%}
 .aktuelt-figure{margin-left:0;margin-right:0}
 .aktuelt-figure img,
-.aktuelt-pair img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}
+.aktuelt-pair img{border-radius:14px;border:1px solid var(--line)}
+.aktuelt-figure img{aspect-ratio:4/3}
+.aktuelt-pair img{aspect-ratio:3/4}
 .aktuelt-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
-.aktuelt-pair figure{margin:0}
+.aktuelt-pair figure{margin:0;min-width:0}
 .aktuelt-hero figcaption,
 .aktuelt-figure figcaption,
 .aktuelt-pair figcaption{margin:8px 2px 0;color:var(--ink-3);font-size:14px;font-weight:400;line-height:1.4}
 .kicker a{color:inherit;text-decoration:none}
 .kicker a:hover{text-decoration:underline}
+@media (max-width:720px){
+  .aktuelt-pair{grid-template-columns:1fr;gap:16px}
+}
 
 /* Blogg */
-.legal.blogg{max-width:920px;margin-inline:auto}
+.legal.blogg{max-width:920px;margin-inline:auto;overflow-wrap:break-word}
 .blogg-list{display:grid;gap:18px;margin-top:28px}
-.blogg-card{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:8px 22px;align-items:center;padding:16px;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-sm)}
-.blogg-card-media{aspect-ratio:3/2;overflow:hidden;border-radius:14px;border:1px solid var(--line);background:#fff}
-.blogg-card-media img{width:100%;height:100%;object-fit:cover;display:block}
-.blogg-card-media img.blogg-logo{object-fit:contain;padding:16px}
+.blogg-card{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:8px 22px;align-items:center;padding:16px;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-sm);min-width:0;max-width:100%}
+.blogg-card-media{overflow:hidden;min-width:0;max-width:100%;border-radius:14px;border:1px solid var(--line);background:#fff}
+.blogg-card-media img{width:100%;max-width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+.blogg-card-media img.blogg-logo{object-fit:contain;background:#fff}
 .blogg-card time{display:block;color:var(--ink-3);font-size:14px;font-weight:600}
 .legal.blogg .blogg-card h2{margin:4px 0 8px;font-size:clamp(1.25rem,2vw,1.55rem)}
 .legal.blogg .blogg-card h2 a{color:var(--ink);text-decoration:none}
 .legal.blogg .blogg-card h2 a:hover{color:var(--fjord-600)}
 .legal.blogg .blogg-card p{margin:0;font-size:15.5px}
 @media (max-width:700px){
-  .blogg-card{grid-template-columns:1fr;gap:14px}
+  .section-blogg{padding:36px 0 56px}
+  .blogg-list{gap:14px;margin-top:18px}
+  .blogg-card{grid-template-columns:1fr;gap:12px;padding:12px}
 }

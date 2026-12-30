@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /prosjekter/mr-pukk-furuset
+Disallow: /jesper/
 
 Sitemap: https://fjellhoy.com/sitemap.xml
 
